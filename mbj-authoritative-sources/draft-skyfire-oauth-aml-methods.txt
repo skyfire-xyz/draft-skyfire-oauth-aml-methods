@@ -5,10 +5,10 @@
 Web Authorization Protocol                                    A. Agarwal
 Internet-Draft                                      Skyfire Systems Inc.
 Intended status: Standards Track                                M. Jones
-Expires: 5 April 2027                             Self-Issued Consulting
+Expires: 4 July 2027                              Self-Issued Consulting
                                                                   N. Ali
                                                                 Experian
-                                                          2 October 2026
+                                                        31 December 2026
 
 
                   Anti-Money Laundering Methods Values
@@ -53,7 +53,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 5 April 2027.
+   This Internet-Draft will expire on 4 July 2027.
 
 Copyright Notice
 
@@ -155,27 +155,30 @@ Table of Contents
 3.2.1.  "ofac" (OFAC Compliance) Method
 
    ofac:
-      OFAC Compliance, as described in [OFAC]
+      OFAC Compliance, as described in [OFAC-Compliance]
 
 3.2.2.  "sanc" (Sanctions Screening) Method
 
    sanc:
-      Sanctions Screening, as described in [Sanctions]
+      Sanctions Screening, as described in Recommendations 6 and 7 of
+      [FATF-Recommendations] and in [Wolfsberg-Sanctions]
 
 3.2.3.  "watch" (Watchlist Screening) Method
 
    watch:
-      Watchlist Screening, as described in [Watchlist]
+      Watchlist Screening, as described in [Watchlist].  Examples of
+      lists screened against include [UN-Consolidated-List] and the
+      314(a) subject lists described in [FinCEN-314a].
 
 3.2.4.  "pep" (Politically Exposed Persons Screening) Method
 
    pep:
-      Politically Exposed Persons Screening, as described in [PEPs]
+      Politically Exposed Persons Screening, as described in [FATF-PEPs]
 
 3.2.5.  "adv" (Adverse Media Screening) Method
 
    adv:
-      Adverse Media Screening, as described in [AdverseMedia]
+      Adverse Media Screening, as described in [Wolfsberg-NegativeNews]
 
 4.  Security Considerations
 
@@ -212,7 +215,7 @@ Table of Contents
    specification that defines it.  This specification registers the
    Anti-Money Laundering Method values defined in Section 3.2.
 
-   Values are registered on an Expert Review [RFC5226] basis after a
+   Values are registered on an Expert Review [RFC8126] basis after a
    three-week review period on the <jwt-reg-review@ietf.org> mailing
    list, on the advice of one or more Designated Experts.  To increase
    potential interoperability, the Designated Experts are requested to
@@ -336,19 +339,26 @@ Table of Contents
 
 7.1.  Normative References
 
-   [AdverseMedia]
-              Thomson Reuters, "Adverse media screening: An overview",
-              May 2025, <https://legal.thomsonreuters.com/blog/overview-
-              adverse-media-screening/>.
+   [FATF-PEPs]
+              Financial Action Task Force (FATF), "FATF Guidance:
+              Politically Exposed Persons (Recommendations 12 and 22)",
+              June 2013, <https://www.fatf-
+              gafi.org/en/publications/Fatfrecommendations/Peps-
+              r12-r22.html>.
 
-   [OFAC]     Office of Foreign Assets Control, U.S. Department of the
-              Treasury, "Starting an OFAC Compliance Program", January
-              2015, <https://ofac.treasury.gov/faqs/topic/1596>.
+   [FATF-Recommendations]
+              Financial Action Task Force (FATF), "International
+              Standards on Combating Money Laundering and the Financing
+              of Terrorism & Proliferation: The FATF Recommendations",
+              February 2025, <https://www.fatf-
+              gafi.org/en/publications/Fatfrecommendations/Fatf-
+              recommendations.html>.
 
-   [PEPs]     Moody's, "Identifying Politically Exposed Persons (PEPs)
-              and their associates",
-              <https://www.moodys.com/web/en/us/kyc/solutions/screen-
-              monitor/peps.html>.
+   [OFAC-Compliance]
+              Office of Foreign Assets Control, U.S. Department of the
+              Treasury, "A Framework for OFAC Compliance Commitments",
+              May 2019, <https://ofac.treasury.gov/system/files/126/
+              framework_ofac_cc.pdf>.
 
    [RFC2119]  Bradner, S., "Key words for use in RFCs to Indicate
               Requirement Levels", BCP 14, RFC 2119,
@@ -363,25 +373,35 @@ Table of Contents
               2119 Key Words", BCP 14, RFC 8174, DOI 10.17487/RFC8174,
               May 2017, <https://www.rfc-editor.org/rfc/rfc8174>.
 
-   [Sanctions]
-              Swift, "Why sanctions screening is critical for financial
-              institutions", <https://www.swift.com/risk-and-
-              compliance/sanctions/why-sanctions-screening-critical-
-              financial-institutions>.
-
    [Watchlist]
               persona, "What is watchlist screening? A complete guide",
               January 2026, <https://withpersona.com/blog/what-is-
               watchlist-screening/>.
 
+   [Wolfsberg-NegativeNews]
+              The Wolfsberg Group, "Wolfsberg Group Negative News
+              Screening FAQs", 2022,
+              <https://wolfsberg-group.org/resources/20/118>.
+
+   [Wolfsberg-Sanctions]
+              The Wolfsberg Group, "Wolfsberg Guidance on Sanctions
+              Screening", 21 January 2019,
+              <https://wolfsberg-group.org/resources/20/53>.
+
 7.2.  Informative References
+
+   [FinCEN-314a]
+              Financial Crimes Enforcement Network (FinCEN), U.S.
+              Department of the Treasury, "FinCEN's 314(a) Fact Sheet",
+              2 September 2025, <https://www.fincen.gov/system/files/
+              shared/314afactsheet.pdf>.
 
    [I-D.skyfire-oauth-kyapay-token]
               Agarwal, A. and M. B. Jones, "KYAPay Token", Work in
               Progress, Internet-Draft, draft-skyfire-oauth-kyapay-
-              token-01, 19 July 2026,
+              token-04, 15 November 2026,
               <https://datatracker.ietf.org/doc/html/draft-skyfire-
-              oauth-kyapay-token-01>.
+              oauth-kyapay-token-04>.
 
    [IANA.AMR] IANA, "Authentication Method Reference Values",
               <https://www.iana.org/assignments/authentication-method-
@@ -397,10 +417,16 @@ Table of Contents
               errata set 2", 15 December 2023,
               <https://openid.net/specs/openid-connect-core-1_0.html>.
 
-   [RFC5226]  Narten, T. and H. Alvestrand, "Guidelines for Writing an
-              IANA Considerations Section in RFCs", RFC 5226,
-              DOI 10.17487/RFC5226, May 2008,
-              <https://www.rfc-editor.org/rfc/rfc5226>.
+   [RFC8126]  Cotton, M., Leiba, B., and T. Narten, "Guidelines for
+              Writing an IANA Considerations Section in RFCs", BCP 26,
+              RFC 8126, DOI 10.17487/RFC8126, June 2017,
+              <https://www.rfc-editor.org/rfc/rfc8126>.
+
+   [UN-Consolidated-List]
+              United Nations Security Council, "United Nations Security
+              Council Consolidated List",
+              <https://www.un.org/securitycouncil/content/un-sc-
+              consolidated-list>.
 
 Acknowledgments
 

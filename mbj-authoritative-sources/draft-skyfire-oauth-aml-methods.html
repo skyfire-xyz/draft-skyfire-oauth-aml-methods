@@ -14,7 +14,7 @@ Countering the Financing of Terrorism (CFT) methods in many jurisdictions worldw
 This specification defines a claim and values for declaring what AML/CFT
 methods were employed. 
     " name="description">
-<meta content="xml2rfc 3.34.0" name="generator">
+<meta content="xml2rfc 3.35.0" name="generator">
 <meta content="agent" name="keyword">
 <meta content="agentic" name="keyword">
 <meta content="payment" name="keyword">
@@ -27,19 +27,19 @@ methods were employed.
 <meta content="CFT" name="keyword">
 <meta content="draft-skyfire-oauth-aml-methods-latest" name="ietf.draft">
 <!-- Generator version information:
-  xml2rfc 3.34.0
-    Python 3.14.7
-    ConfigArgParse 1.7.5
+  xml2rfc 3.35.0
+    Python 3.14.10
+    ConfigArgParse 1.10.2
     google-i18n-address 3.1.1
     intervaltree 3.2.1
     Jinja2 3.1.6
-    lxml 6.1.1
+    lxml 6.2.1
     natsort 8.4.0
-    platformdirs 4.11.7
+    platformdirs 4.14.9
     pycountry 24.6.1
-    PyYAML 6.0.3
-    requests 2.33.1
-    wcwidth 0.8.3
+    PyYAML 6.0.4
+    requests 2.34.2
+    wcwidth 0.9.6
 -->
 <link href="draft-skyfire-oauth-aml-methods.xml" rel="alternate" type="application/rfc+xml">
 <link href="#copyright" rel="license">
@@ -1040,7 +1040,7 @@ svg {
   & :is([stroke="white"], [stroke^="#fff"]) {
     stroke: var(--background-color);
   }
-  & :is([fill="black"], [fill^="#000"], :not([fill])) {
+  & :is([fill="black"], [fill^="#000"], :not([fill], [fill] *)) {
     fill: var(--text-color);
   }
   & :is([fill="white"], [fill^="#fff"]) {
@@ -1055,11 +1055,11 @@ svg {
 <thead><tr>
 <td class="left">Internet-Draft</td>
 <td class="center">Anti-Money Laundering Methods Values</td>
-<td class="right">September 2026</td>
+<td class="right">December 2026</td>
 </tr></thead>
 <tfoot><tr>
 <td class="left">Agarwal, et al.</td>
-<td class="center">Expires 21 March 2027</td>
+<td class="center">Expires 4 July 2027</td>
 <td class="right">[Page]</td>
 </tr></tfoot>
 </table>
@@ -1072,12 +1072,12 @@ svg {
 <dd class="internet-draft">draft-skyfire-oauth-aml-methods-latest</dd>
 <dt class="label-published">Published:</dt>
 <dd class="published">
-<time datetime="2026-09-17" class="published">17 September 2026</time>
+<time datetime="2026-12-31" class="published">31 December 2026</time>
     </dd>
 <dt class="label-intended-status">Intended Status:</dt>
 <dd class="intended-status">Standards Track</dd>
 <dt class="label-expires">Expires:</dt>
-<dd class="expires"><time datetime="2027-03-21">21 March 2027</time></dd>
+<dd class="expires"><time datetime="2027-07-04">4 July 2027</time></dd>
 <dt class="label-authors">Authors:</dt>
 <dd class="authors">
 <div class="author">
@@ -1138,7 +1138,7 @@ methods were employed.<a href="#section-abstract-1" class="pilcrow">¶</a></p>
         time. It is inappropriate to use Internet-Drafts as reference
         material or to cite them other than as "work in progress."<a href="#section-boilerplate.1-3" class="pilcrow">¶</a></p>
 <p id="section-boilerplate.1-4">
-        This Internet-Draft will expire on 21 March 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
+        This Internet-Draft will expire on 4 July 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="copyright">
@@ -1335,7 +1335,7 @@ are defined by this specification.<a href="#section-3.2-1" class="pilcrow">¶</a
 <span class="break"></span><dl class="dlNewline" id="section-3.2.1-1">
             <dt id="section-3.2.1-1.1">ofac:</dt>
             <dd style="margin-left: 1.5em" id="section-3.2.1-1.2">
-              <p id="section-3.2.1-1.2.1">OFAC Compliance, as described in <span>[<a href="#OFAC" class="cite xref">OFAC</a>]</span><a href="#section-3.2.1-1.2.1" class="pilcrow">¶</a></p>
+              <p id="section-3.2.1-1.2.1">OFAC Compliance, as described in <span>[<a href="#OFAC-Compliance" class="cite xref">OFAC-Compliance</a>]</span><a href="#section-3.2.1-1.2.1" class="pilcrow">¶</a></p>
 </dd>
           <dd class="break"></dd>
 </dl>
@@ -1349,7 +1349,7 @@ are defined by this specification.<a href="#section-3.2-1" class="pilcrow">¶</a
 <span class="break"></span><dl class="dlNewline" id="section-3.2.2-1">
             <dt id="section-3.2.2-1.1">sanc:</dt>
             <dd style="margin-left: 1.5em" id="section-3.2.2-1.2">
-              <p id="section-3.2.2-1.2.1">Sanctions Screening, as described in <span>[<a href="#Sanctions" class="cite xref">Sanctions</a>]</span><a href="#section-3.2.2-1.2.1" class="pilcrow">¶</a></p>
+              <p id="section-3.2.2-1.2.1">Sanctions Screening, as described in Recommendations 6 and 7 of <span>[<a href="#FATF-Recommendations" class="cite xref">FATF-Recommendations</a>]</span> and in <span>[<a href="#Wolfsberg-Sanctions" class="cite xref">Wolfsberg-Sanctions</a>]</span><a href="#section-3.2.2-1.2.1" class="pilcrow">¶</a></p>
 </dd>
           <dd class="break"></dd>
 </dl>
@@ -1363,7 +1363,8 @@ are defined by this specification.<a href="#section-3.2-1" class="pilcrow">¶</a
 <span class="break"></span><dl class="dlNewline" id="section-3.2.3-1">
             <dt id="section-3.2.3-1.1">watch:</dt>
             <dd style="margin-left: 1.5em" id="section-3.2.3-1.2">
-              <p id="section-3.2.3-1.2.1">Watchlist Screening, as described in <span>[<a href="#Watchlist" class="cite xref">Watchlist</a>]</span><a href="#section-3.2.3-1.2.1" class="pilcrow">¶</a></p>
+              <p id="section-3.2.3-1.2.1">Watchlist Screening, as described in <span>[<a href="#Watchlist" class="cite xref">Watchlist</a>]</span>.
+Examples of lists screened against include <span>[<a href="#UN-Consolidated-List" class="cite xref">UN-Consolidated-List</a>]</span> and the 314(a) subject lists described in <span>[<a href="#FinCEN-314a" class="cite xref">FinCEN-314a</a>]</span>.<a href="#section-3.2.3-1.2.1" class="pilcrow">¶</a></p>
 </dd>
           <dd class="break"></dd>
 </dl>
@@ -1377,7 +1378,7 @@ are defined by this specification.<a href="#section-3.2-1" class="pilcrow">¶</a
 <span class="break"></span><dl class="dlNewline" id="section-3.2.4-1">
             <dt id="section-3.2.4-1.1">pep:</dt>
             <dd style="margin-left: 1.5em" id="section-3.2.4-1.2">
-              <p id="section-3.2.4-1.2.1">Politically Exposed Persons Screening, as described in <span>[<a href="#PEPs" class="cite xref">PEPs</a>]</span><a href="#section-3.2.4-1.2.1" class="pilcrow">¶</a></p>
+              <p id="section-3.2.4-1.2.1">Politically Exposed Persons Screening, as described in <span>[<a href="#FATF-PEPs" class="cite xref">FATF-PEPs</a>]</span><a href="#section-3.2.4-1.2.1" class="pilcrow">¶</a></p>
 </dd>
           <dd class="break"></dd>
 </dl>
@@ -1391,7 +1392,7 @@ are defined by this specification.<a href="#section-3.2-1" class="pilcrow">¶</a
 <span class="break"></span><dl class="dlNewline" id="section-3.2.5-1">
             <dt id="section-3.2.5-1.1">adv:</dt>
             <dd style="margin-left: 1.5em" id="section-3.2.5-1.2">
-              <p id="section-3.2.5-1.2.1">Adverse Media Screening, as described in <span>[<a href="#AdverseMedia" class="cite xref">AdverseMedia</a>]</span><a href="#section-3.2.5-1.2.1" class="pilcrow">¶</a></p>
+              <p id="section-3.2.5-1.2.1">Adverse Media Screening, as described in <span>[<a href="#Wolfsberg-NegativeNews" class="cite xref">Wolfsberg-NegativeNews</a>]</span><a href="#section-3.2.5-1.2.1" class="pilcrow">¶</a></p>
 </dd>
           <dd class="break"></dd>
 </dl>
@@ -1469,7 +1470,7 @@ and a reference to the specification that defines it.
 This specification registers the Anti-Money Laundering Method values
 defined in <a href="#amlValues" class="auto internal xref">Section 3.2</a>.<a href="#section-6.2-1" class="pilcrow">¶</a></p>
 <p id="section-6.2-2">Values are registered on an Expert Review
-<span>[<a href="#RFC5226" class="cite xref">RFC5226</a>]</span> basis after a three-week review period on the &lt;jwt-reg-review@ietf.org&gt; mailing
+<span>[<a href="#RFC8126" class="cite xref">RFC8126</a>]</span> basis after a three-week review period on the &lt;jwt-reg-review@ietf.org&gt; mailing
 list, on the advice of one or more Designated Experts.
 To increase potential interoperability, the Designated Experts are requested to encourage
 registrants to provide the location of a publicly accessible specification
@@ -1671,17 +1672,17 @@ sections may also be included but is not required.<a href="#section-6.2.1-1.8.1"
 <a href="#section-7.1" class="section-number selfRef">7.1. </a><a href="#name-normative-references" class="section-name selfRef">Normative References</a>
         </h3>
 <dl class="references">
-<dt id="AdverseMedia">[AdverseMedia]</dt>
+<dt id="FATF-PEPs">[FATF-PEPs]</dt>
         <dd>
-<span class="refAuthor">Thomson Reuters</span>, <span class="refTitle">"Adverse media screening: An overview"</span>, <time datetime="2025-05" class="refDate">May 2025</time>, <span>&lt;<a href="https://legal.thomsonreuters.com/blog/overview-adverse-media-screening/">https://legal.thomsonreuters.com/blog/overview-adverse-media-screening/</a>&gt;</span>. </dd>
+<span class="refAuthor">Financial Action Task Force (FATF)</span>, <span class="refTitle">"FATF Guidance: Politically Exposed Persons (Recommendations 12 and 22)"</span>, <time datetime="2013-06" class="refDate">June 2013</time>, <span>&lt;<a href="https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Peps-r12-r22.html">https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Peps-r12-r22.html</a>&gt;</span>. </dd>
 <dd class="break"></dd>
-<dt id="OFAC">[OFAC]</dt>
+<dt id="FATF-Recommendations">[FATF-Recommendations]</dt>
         <dd>
-<span class="refAuthor">Office of Foreign Assets Control, U.S. Department of the Treasury</span>, <span class="refTitle">"Starting an OFAC Compliance Program"</span>, <time datetime="2015-01" class="refDate">January 2015</time>, <span>&lt;<a href="https://ofac.treasury.gov/faqs/topic/1596">https://ofac.treasury.gov/faqs/topic/1596</a>&gt;</span>. </dd>
+<span class="refAuthor">Financial Action Task Force (FATF)</span>, <span class="refTitle">"International Standards on Combating Money Laundering and the Financing of Terrorism &amp; Proliferation: The FATF Recommendations"</span>, <time datetime="2025-02" class="refDate">February 2025</time>, <span>&lt;<a href="https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html">https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html</a>&gt;</span>. </dd>
 <dd class="break"></dd>
-<dt id="PEPs">[PEPs]</dt>
+<dt id="OFAC-Compliance">[OFAC-Compliance]</dt>
         <dd>
-<span class="refAuthor">Moody's</span>, <span class="refTitle">"Identifying Politically Exposed Persons (PEPs) and their associates"</span>, <span>&lt;<a href="https://www.moodys.com/web/en/us/kyc/solutions/screen-monitor/peps.html">https://www.moodys.com/web/en/us/kyc/solutions/screen-monitor/peps.html</a>&gt;</span>. </dd>
+<span class="refAuthor">Office of Foreign Assets Control, U.S. Department of the Treasury</span>, <span class="refTitle">"A Framework for OFAC Compliance Commitments"</span>, <time datetime="2019-05" class="refDate">May 2019</time>, <span>&lt;<a href="https://ofac.treasury.gov/system/files/126/framework_ofac_cc.pdf">https://ofac.treasury.gov/system/files/126/framework_ofac_cc.pdf</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 <dt id="RFC2119">[RFC2119]</dt>
         <dd>
@@ -1695,13 +1696,17 @@ sections may also be included but is not required.<a href="#section-6.2.1-1.8.1"
         <dd>
 <span class="refAuthor">Leiba, B.</span>, <span class="refTitle">"Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words"</span>, <span class="seriesInfo">BCP 14</span>, <span class="seriesInfo">RFC 8174</span>, <span class="seriesInfo">DOI 10.17487/RFC8174</span>, <time datetime="2017-05" class="refDate">May 2017</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc8174">https://www.rfc-editor.org/rfc/rfc8174</a>&gt;</span>. </dd>
 <dd class="break"></dd>
-<dt id="Sanctions">[Sanctions]</dt>
-        <dd>
-<span class="refAuthor">Swift</span>, <span class="refTitle">"Why sanctions screening is critical for financial institutions"</span>, <span>&lt;<a href="https://www.swift.com/risk-and-compliance/sanctions/why-sanctions-screening-critical-financial-institutions">https://www.swift.com/risk-and-compliance/sanctions/why-sanctions-screening-critical-financial-institutions</a>&gt;</span>. </dd>
-<dd class="break"></dd>
 <dt id="Watchlist">[Watchlist]</dt>
-      <dd>
+        <dd>
 <span class="refAuthor">persona</span>, <span class="refTitle">"What is watchlist screening? A complete guide"</span>, <time datetime="2026-01" class="refDate">January 2026</time>, <span>&lt;<a href="https://withpersona.com/blog/what-is-watchlist-screening/">https://withpersona.com/blog/what-is-watchlist-screening/</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="Wolfsberg-NegativeNews">[Wolfsberg-NegativeNews]</dt>
+        <dd>
+<span class="refAuthor">The Wolfsberg Group</span>, <span class="refTitle">"Wolfsberg Group Negative News Screening FAQs"</span>, <time datetime="2022" class="refDate">2022</time>, <span>&lt;<a href="https://wolfsberg-group.org/resources/20/118">https://wolfsberg-group.org/resources/20/118</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="Wolfsberg-Sanctions">[Wolfsberg-Sanctions]</dt>
+      <dd>
+<span class="refAuthor">The Wolfsberg Group</span>, <span class="refTitle">"Wolfsberg Guidance on Sanctions Screening"</span>, <time datetime="2019-01-21" class="refDate">21 January 2019</time>, <span>&lt;<a href="https://wolfsberg-group.org/resources/20/53">https://wolfsberg-group.org/resources/20/53</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 </dl>
 </section>
@@ -1712,9 +1717,13 @@ sections may also be included but is not required.<a href="#section-6.2.1-1.8.1"
 <a href="#section-7.2" class="section-number selfRef">7.2. </a><a href="#name-informative-references" class="section-name selfRef">Informative References</a>
         </h3>
 <dl class="references">
+<dt id="FinCEN-314a">[FinCEN-314a]</dt>
+        <dd>
+<span class="refAuthor">Financial Crimes Enforcement Network (FinCEN), U.S. Department of the Treasury</span>, <span class="refTitle">"FinCEN's 314(a) Fact Sheet"</span>, <time datetime="2025-09-02" class="refDate">2 September 2025</time>, <span>&lt;<a href="https://www.fincen.gov/system/files/shared/314afactsheet.pdf">https://www.fincen.gov/system/files/shared/314afactsheet.pdf</a>&gt;</span>. </dd>
+<dd class="break"></dd>
 <dt id="I-D.skyfire-oauth-kyapay-token">[I-D.skyfire-oauth-kyapay-token]</dt>
         <dd>
-<span class="refAuthor">Agarwal, A.</span> and <span class="refAuthor">M. B. Jones</span>, <span class="refTitle">"KYAPay Token"</span>, <span class="refContent">Work in Progress</span>, <span class="seriesInfo">Internet-Draft, draft-skyfire-oauth-kyapay-token-01</span>, <time datetime="2026-07-19" class="refDate">19 July 2026</time>, <span>&lt;<a href="https://datatracker.ietf.org/doc/html/draft-skyfire-oauth-kyapay-token-01">https://datatracker.ietf.org/doc/html/draft-skyfire-oauth-kyapay-token-01</a>&gt;</span>. </dd>
+<span class="refAuthor">Agarwal, A.</span> and <span class="refAuthor">M. B. Jones</span>, <span class="refTitle">"KYAPay Token"</span>, <span class="refContent">Work in Progress</span>, <span class="seriesInfo">Internet-Draft, draft-skyfire-oauth-kyapay-token-04</span>, <time datetime="2026-11-15" class="refDate">15 November 2026</time>, <span>&lt;<a href="https://datatracker.ietf.org/doc/html/draft-skyfire-oauth-kyapay-token-04">https://datatracker.ietf.org/doc/html/draft-skyfire-oauth-kyapay-token-04</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 <dt id="IANA.AMR">[IANA.AMR]</dt>
         <dd>
@@ -1728,9 +1737,13 @@ sections may also be included but is not required.<a href="#section-6.2.1-1.8.1"
         <dd>
 <span class="refAuthor">Sakimura, N.</span>, <span class="refAuthor">Bradley, J.</span>, <span class="refAuthor">Jones, M. B.</span>, <span class="refAuthor">Medeiros, B. de.</span>, and <span class="refAuthor">C. Mortimore</span>, <span class="refTitle">"OpenID Connect Core 1.0 incorporating errata set 2"</span>, <time datetime="2023-12-15" class="refDate">15 December 2023</time>, <span>&lt;<a href="https://openid.net/specs/openid-connect-core-1_0.html">https://openid.net/specs/openid-connect-core-1_0.html</a>&gt;</span>. </dd>
 <dd class="break"></dd>
-<dt id="RFC5226">[RFC5226]</dt>
+<dt id="RFC8126">[RFC8126]</dt>
+        <dd>
+<span class="refAuthor">Cotton, M.</span>, <span class="refAuthor">Leiba, B.</span>, and <span class="refAuthor">T. Narten</span>, <span class="refTitle">"Guidelines for Writing an IANA Considerations Section in RFCs"</span>, <span class="seriesInfo">BCP 26</span>, <span class="seriesInfo">RFC 8126</span>, <span class="seriesInfo">DOI 10.17487/RFC8126</span>, <time datetime="2017-06" class="refDate">June 2017</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc8126">https://www.rfc-editor.org/rfc/rfc8126</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="UN-Consolidated-List">[UN-Consolidated-List]</dt>
       <dd>
-<span class="refAuthor">Narten, T.</span> and <span class="refAuthor">H. Alvestrand</span>, <span class="refTitle">"Guidelines for Writing an IANA Considerations Section in RFCs"</span>, <span class="seriesInfo">RFC 5226</span>, <span class="seriesInfo">DOI 10.17487/RFC5226</span>, <time datetime="2008-05" class="refDate">May 2008</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc5226">https://www.rfc-editor.org/rfc/rfc5226</a>&gt;</span>. </dd>
+<span class="refAuthor">United Nations Security Council</span>, <span class="refTitle">"United Nations Security Council Consolidated List"</span>, <span>&lt;<a href="https://www.un.org/securitycouncil/content/un-sc-consolidated-list">https://www.un.org/securitycouncil/content/un-sc-consolidated-list</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 </dl>
 </section>
