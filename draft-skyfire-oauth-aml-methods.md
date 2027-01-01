@@ -49,39 +49,45 @@ author:
 
 normative:
   RFC7519:
-  OFAC:
-    target: https://ofac.treasury.gov/faqs/topic/1596
-    title: "Starting an OFAC Compliance Program"
-    date: January 30, 2015
+  OFAC-Compliance:
+    target: https://ofac.treasury.gov/system/files/126/framework_ofac_cc.pdf
+    title: "A Framework for OFAC Compliance Commitments"
+    date: May 2, 2019
     author:
       - org: Office of Foreign Assets Control, U.S. Department of the Treasury
-  Sanctions:
-    target: https://www.swift.com/risk-and-compliance/sanctions/why-sanctions-screening-critical-financial-institutions
-    title: "Why sanctions screening is critical for financial institutions"
+  FATF-Recommendations:
+    target: https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html
+    title: "International Standards on Combating Money Laundering and the Financing of Terrorism & Proliferation: The FATF Recommendations"
+    date: 2025-02
     author:
-      - org: Swift
-    date: false
+      - org: Financial Action Task Force (FATF)
+  Wolfsberg-Sanctions:
+    target: https://wolfsberg-group.org/resources/20/53
+    title: "Wolfsberg Guidance on Sanctions Screening"
+    author:
+      - org: The Wolfsberg Group
+    date: 2019-01-21
   Watchlist:
     target: https://withpersona.com/blog/what-is-watchlist-screening/
     title: "What is watchlist screening? A complete guide"
     date: January 12, 2026
     author:
       - org: persona
-  PEPs:
-    target: https://www.moodys.com/web/en/us/kyc/solutions/screen-monitor/peps.html
-    title: "Identifying Politically Exposed Persons (PEPs) and their associates"
+  FATF-PEPs:
+    target: https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Peps-r12-r22.html
+    title: "FATF Guidance: Politically Exposed Persons (Recommendations 12 and 22)"
     author:
-      - org: Moody's
-    date: false
-  AdverseMedia:
-    target: https://legal.thomsonreuters.com/blog/overview-adverse-media-screening/
-    title: "Adverse media screening: An overview"
-    date: May 8, 2025
+      - org: Financial Action Task Force (FATF)
+    date: 2013-06
+  Wolfsberg-NegativeNews:
+    target: https://wolfsberg-group.org/resources/20/118
+    title: "Wolfsberg Group Negative News Screening FAQs"
+    date: 2022
     author:
-      - org: Thomson Reuters
+      - org: The Wolfsberg Group
 
 informative:
-  RFC5226:
+  RFC8126:
   I-D.skyfire-oauth-kyapay-token:
   OpenID.Core:
     target: https://openid.net/specs/openid-connect-core-1_0.html
@@ -105,6 +111,18 @@ informative:
     target: https://www.iana.org/assignments/authentication-method-reference-values
     title: Authentication Method Reference Values
     date: false
+  UN-Consolidated-List:
+    target: https://www.un.org/securitycouncil/content/un-sc-consolidated-list
+    title: "United Nations Security Council Consolidated List"
+    author:
+      - org: United Nations Security Council
+    date: false
+  FinCEN-314a:
+    target: https://www.fincen.gov/system/files/shared/314afactsheet.pdf
+    title: "FinCEN's 314(a) Fact Sheet"
+    author:
+      - org: Financial Crimes Enforcement Network (FinCEN), U.S. Department of the Treasury
+    date: 2025-09-02
 
 ...
 
@@ -178,31 +196,32 @@ are defined by this specification.
 
 {:vspace}
 ofac:
-: OFAC Compliance, as described in {{OFAC}}
+: OFAC Compliance, as described in {{OFAC-Compliance}}
 
 ### "sanc" (Sanctions Screening) Method {#sancMethod}
 
 {:vspace}
 sanc:
-: Sanctions Screening, as described in {{Sanctions}}
+: Sanctions Screening, as described in Recommendations 6 and 7 of {{FATF-Recommendations}} and in {{Wolfsberg-Sanctions}}
 
 ### "watch" (Watchlist Screening) Method {#watchMethod}
 
 {:vspace}
 watch:
-: Watchlist Screening, as described in {{Watchlist}}
+: Watchlist Screening, as described in {{Watchlist}}.
+  Examples of lists screened against include {{UN-Consolidated-List}} and the 314(a) subject lists described in {{FinCEN-314a}}.
 
 ### "pep" (Politically Exposed Persons Screening) Method {#pepMethod}
 
 {:vspace}
 pep:
-: Politically Exposed Persons Screening, as described in {{PEPs}}
+: Politically Exposed Persons Screening, as described in {{FATF-PEPs}}
 
 ### "adv" (Adverse Media Screening) Method {#advMethod}
 
 {:vspace}
 adv:
-: Adverse Media Screening, as described in {{AdverseMedia}}
+: Adverse Media Screening, as described in {{Wolfsberg-NegativeNews}}
 
 
 # Security Considerations
@@ -244,7 +263,7 @@ This specification registers the Anti-Money Laundering Method values
 defined in {{amlValues}}.
 
 Values are registered on an Expert Review
-{{RFC5226}} basis after a three-week review period on the &lt;jwt-reg-review@ietf.org&gt; mailing
+{{RFC8126}} basis after a three-week review period on the &lt;jwt-reg-review@ietf.org&gt; mailing
 list, on the advice of one or more Designated Experts.
 To increase potential interoperability, the Designated Experts are requested to encourage
 registrants to provide the location of a publicly accessible specification
@@ -368,6 +387,10 @@ for his contributions to the specification.
 {: numbered="false"}
 
 [[ to be removed by the RFC Editor before publication as an RFC ]]
+
+-02
+
+* Reference authoritative sources in method definitions.
 
 -01
 
