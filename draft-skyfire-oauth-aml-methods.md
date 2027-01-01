@@ -207,12 +207,24 @@ adv:
 
 # Security Considerations
 
+The usefulness of the "aml" (Anti-Money Laundering Methods) claim
+rests on the assumption that
+the issuer will provide true information in the claim value.
+(Of course, this is true of other claims provided by the issuer as well.)
+
+The claim does not provide information about when the checks were performed.
+
 The security considerations defined in
 JSON Web Token (JWT) {{RFC7519}}
 apply to this specification.
 
 
 # Privacy Considerations
+
+Some AML information may be sensitive.
+Participants should take steps to prevent this
+(and other sensitive information in the token)
+from leaking to unintended parties.
 
 The privacy considerations defined in
 JSON Web Token (JWT) {{RFC7519}}
@@ -368,6 +380,11 @@ for his contributions to the specification.
 {: numbered="false"}
 
 [[ to be removed by the RFC Editor before publication as an RFC ]]
+
+-02
+
+* Fix #4: Add suggested text from Jean Diaconu's review to
+  the Security Considerations and Privacy Consideration sections.
 
 -01
 
