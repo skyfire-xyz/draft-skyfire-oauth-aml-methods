@@ -388,6 +388,10 @@ for his contributions to the specification.
 
 [[ to be removed by the RFC Editor before publication as an RFC ]]
 
+-02
+
+* Reference authoritative sources in method definitions.
+
 -01
 
 * Described that the "aml" claim contains a set of anti-money laundering methods that succeeded.
